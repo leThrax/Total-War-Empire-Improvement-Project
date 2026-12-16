@@ -2,7 +2,7 @@
 
 **Fixes, performance and graphics upgrades for _Empire: Total War_ now support for _Napoleon: Total War_**
 
-![Version](https://img.shields.io/badge/version-0.9.8--beta-orange)
+![Version](https://img.shields.io/badge/version-0.9.9--beta-orange)
 ![Game](https://img.shields.io/badge/Empire%3A%20Total%20War-Steam%20v1.5.0-8b0000)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue)
 ![Requires](https://img.shields.io/badge/requires-DXVK%20(included)-green)
@@ -63,6 +63,41 @@ files are included. Most settings can be changed in the game, in a **Patch Optio
 - **Typeface:** the game's text in Libre Caslon Text, a classic serif that stays sharp at every size.
 - **Optional:** highlight roll-off, bloom, exposure, vibrance, sea ripple distance, campaign terrain detail
   (see `empire_patch.ini`).
+
+### 💻 Console
+- **New ingame console:** 
+Press F11 to open the new ingame console. Execute the games debug and cheat commands right from inside the game. Cycle through commands with tab, with built-in auto-complete and parameter suggestion. ```help;``` write the full command lists to text files in the game folder.
+- **Restored commands**: 
+  - enrich_faction <amount> [faction] : money cheat
+  - unveil_black_shroud [faction] : reveals the whole map
+  - disable_shroud [faction] : Lifts the fog of war
+  - enable_shroud [faction] : Enables the fog of war
+  - pause_campaign_ai
+  - unpause_campaign_ai
+  - all_end_turn : ends the turn for all factions
+  - remove_pathfinding_barrier [name] : Removes the pathfinding barrier
+  - kill_faction <faction> [heir faction]
+  - force_successful_rebellion <region>
+  - call_election [faction]
+  - grant_prestige <faction> <a> [b] [c] [d]
+  - give_trait <trait> [level]
+  - remove_trait <trait>
+  - disband_unit <card…>
+  - sack_commander
+- **New commands**:
+  - patch_help
+  - views / view <name> [on|off] : Lists the game's hidden views (Battle Debug, Campaign Debug, CAI UI, …) and switches them
+  - options [filter] / option <name> [on|off] : Lists and switches the debug-menu switches live
+  - vars [filter] / var <name> [value] : Lists, reads and sets engine variables live
+  - debug_text [on|off] : Turns the restored debug text on or off
+  -  debug_lines [on|off] : Turns the restored debug lines on or off
+  -  cursor_position [on|off] : Turns Campaign Debug's cursor position readout on or off
+  -  render_stats [on|off] : Shows draw calls, primitives and frame time
+  -  traits : Lists the selected character's traits with level and points
+  -  selected : Prints the selected character: name, faction, type, action points, army size and trait count
+  -  exec <file> : Runs the commands in a text file in the game folder
+  -  bind [key] [command] / unbind <key> : Puts a command on a key, saved in [ConsoleBinds]; bind alone lists the binds
+  -  clear : Empties the console
 
 ---
 
