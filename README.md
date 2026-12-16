@@ -66,7 +66,7 @@ files are included. Most settings can be changed in the game, in a **Patch Optio
 
 ### 💻 Console
 - **New ingame console:** 
-Press F11 to open the new ingame console. Execute the games debug and cheat commands right from inside the game. Cycle through commands with tab, with built-in auto-complete and parameter suggestion. ```help;``` write the full command lists to text files in the game folder.
+Press F11 to open the new ingame console. Execute the games debug and cheat commands right from inside the game. Cycle through commands with tab, with built-in auto-complete and parameter suggestion. ```help;``` writes the full command lists to text files in the game folder.
 - **Restored commands**: 
   - enrich_faction <amount> [faction] : money cheat
   - unveil_black_shroud [faction] : reveals the whole map
