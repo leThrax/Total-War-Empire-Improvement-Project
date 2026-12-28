@@ -2,7 +2,7 @@
 
 **Fixes, performance and graphics upgrades for _Empire: Total War_ now support for _Napoleon: Total War_**
 
-![Version](https://img.shields.io/badge/version-0.9.9--beta-orange)
+![Version](https://img.shields.io/badge/version-0.9.11--beta-orange)
 ![Game](https://img.shields.io/badge/Empire%3A%20Total%20War-Steam%20v1.5.0-8b0000)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue)
 ![Requires](https://img.shields.io/badge/requires-DXVK%20(included)-green)
@@ -228,6 +228,9 @@ resolution and the game folder path. Nothing is sent anywhere automatically: you
 ---
 
 ## Licence
+EmpireElectionFix by drexack
+(https://github.com/drexack/EmpireElectionFix, MIT license, used with permission)
+
 Free to use; redistribution only as the unmodified release archive. See [LICENSE.txt](LICENSE.txt), and
 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) for DXVK, MinHook and Libre Caslon Text.
 
